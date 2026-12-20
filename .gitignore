@@ -1,0 +1,5 @@
+# Raw system logs contain identifying machine/user info — never commit them
+*.log
+
+# Local photos of the printed worksheet
+WhatsApp Image *.jpeg
